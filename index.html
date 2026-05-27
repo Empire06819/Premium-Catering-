@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>CHOP — Premium Catering Lagos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="#"><span>C</span>HOP</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="nav-cta">Book Now</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-tag">Nigeria Premier Catering — Est. 2015</div>
+      <h1 class="hero-title">
+        <span>WE COOK</span>
+        <span class="thin">with passion</span>
+        <span class="accent">FOR NIGERIA</span>
+      </h1>
+      <p class="hero-sub">
+        Authentic Nigerian flavours. World-class presentation. From intimate
+        dinners to 2,000-guest events across Victoria Island, Lekki, and beyond.
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Explore Our Menu</a>
+        <a href="#contact" class="btn-outline">Get a Quote</a>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        Scroll to explore
+      </div>
+      <div class="hero-stat-row">
+        <div class="hero-stat">
+          <div class="num">850<span style="color: var(--fire)">+</span></div>
+          <div class="lbl">Events Catered</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">12<span style="color: var(--fire)">yrs</span></div>
+          <div class="lbl">Experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">98<span style="color: var(--fire)">%</span></div>
+          <div class="lbl">Client Satisfaction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <div class="marquee-item">
+          EGUSI SOUP <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          JOLLOF RICE <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          SUYA PLATTER <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          POUNDED YAM <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          PEPPER SOUP <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          OFADA RICE <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          BOLI & FISH <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          MOIN MOIN <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          EGUSI SOUP <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          JOLLOF RICE <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          SUYA PLATTER <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          POUNDED YAM <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          PEPPER SOUP <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          OFADA RICE <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          BOLI & FISH <span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-item">
+          MOIN MOIN <span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-visual reveal">
+        <div class="card-3d card-main" id="card-main">
+          <div class="card-inner-text">
+            "Food is the language<br />of love in Nigeria. We speak it
+            fluently."
+          </div>
+        </div>
+        <div class="card-3d card-mini">12<br /><span>Years</span></div>
+        <div class="card-3d card-accent">CHOP CATERING</div>
+        <div class="float-label" style="top: 20px; right: 20px; z-index: 10">
+          ★ Nigeria Finest
+        </div>
+      </div>
+
+      <div class="about-body">
+        <div class="section-tag reveal">Our Story</div>
+        <h2 class="section-heading reveal reveal-delay-1">
+          Born from<br /><em>Lagos kitchens</em>
+        </h2>
+        <div class="about-divider reveal reveal-delay-2"></div>
+        <p class="reveal reveal-delay-2">
+          CHOP was born in 2015 from a single conviction: that Nigerian cuisine
+          deserves a world-class platform. We started catering intimate dinner
+          parties in Ikoyi and grew into Lagos's most trusted event caterer.
+        </p>
+        <p class="reveal reveal-delay-3">
+          Every dish we craft carries the soul of our grandmothers' recipes —
+          balanced with contemporary technique and the finest locally-sourced
+          ingredients from Oyingbo Market to Lekki farms.
+        </p>
+        <div class="about-features reveal reveal-delay-3">
+          <div class="feature-item">
+            <h4>Farm to Table</h4>
+            <p>Ingredients sourced fresh daily from Lagos & Ogun state farms</p>
+          </div>
+          <div class="feature-item">
+            <h4>100% Halal</h4>
+            <p>
+              Certified halal kitchen, inclusive of all dietary requirements
+            </p>
+          </div>
+          <div class="feature-item">
+            <h4>NAFDAC Certified</h4>
+            <p>Full regulatory compliance & food safety standards</p>
+          </div>
+          <div class="feature-item">
+            <h4>Expert Chefs</h4>
+            <p>
+              Team of 24 professionally trained Nigerian & international chefs
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <div class="menu-header">
+        <div>
+          <div class="section-tag reveal">Signature Dishes</div>
+          <h2 class="section-heading reveal reveal-delay-1">
+            Our <em>Menu</em>
+          </h2>
+        </div>
+        <a href="#contact" class="btn-outline reveal reveal-delay-2"
+          >Full Menu PDF ↗</a
+        >
+      </div>
+
+      <div class="menu-grid">
+        <!-- Featured -->
+        <div class="menu-card menu-card-featured reveal">
+          <div class="menu-card-inner">
+            <div class="menu-num">01</div>
+            <div class="menu-badge">Chef's Signature</div>
+            <div class="menu-cat">Nigerian Classic</div>
+            <div class="menu-name">
+              Party Jollof<br />& Assorted<br />Protein
+            </div>
+            <div class="menu-desc">
+              Smoky firewood jollof rice with goat meat, chicken, ponmo & dodo.
+              The one that started it all.
+            </div>
+            <div class="menu-price">From ₦35,000 / head</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal reveal-delay-1">
+          <div class="menu-card-inner">
+            <div class="menu-num">02</div>
+            <div class="menu-cat">Soup Course</div>
+            <div class="menu-name">Ofe Onugbu & Pounded Yam</div>
+            <div class="menu-desc">
+              Bitter leaf soup with oxtail, dried fish, and crayfish. Served
+              with hand-pounded yam.
+            </div>
+            <div class="menu-price">₦28,000 / head</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal reveal-delay-2">
+          <div class="menu-card-inner">
+            <div class="menu-num">03</div>
+            <div class="menu-cat">Street Favourite</div>
+            <div class="menu-name">Suya &<br />Pepper Platter</div>
+            <div class="menu-desc">
+              North Nigerian spiced beef suya with fresh tomato, onion, and suya
+              spice dip station.
+            </div>
+            <div class="menu-price">₦22,000 / head</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal reveal-delay-1">
+          <div class="menu-card-inner">
+            <div class="menu-num">04</div>
+            <div class="menu-cat">Contemporary</div>
+            <div class="menu-name">Ofada Rice &<br />Ayamase Sauce</div>
+            <div class="menu-desc">
+              Stone-pot ofada rice with the famous green pepper sauce — a Lagos
+              wedding essential.
+            </div>
+            <div class="menu-price">₦25,000 / head</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal reveal-delay-2">
+          <div class="menu-card-inner">
+            <div class="menu-num">05</div>
+            <div class="menu-cat">Seafood</div>
+            <div class="menu-name">Grilled Whole<br />Catfish</div>
+            <div class="menu-desc">
+              Fresh Kainji Lake catfish, grilled with bole spice blend, served
+              on banana leaf with coconut rice.
+            </div>
+            <div class="menu-price">₦45,000 / head</div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal reveal-delay-3">
+          <div class="menu-card-inner">
+            <div class="menu-num">06</div>
+            <div class="menu-cat">Dessert</div>
+            <div class="menu-name">Puff Puff &<br />Chin Chin Bar</div>
+            <div class="menu-desc">
+              Live-fried puff puff station with honey dip, coconut chin chin,
+              and zobo sorbet.
+            </div>
+            <div class="menu-price">₦12,000 / head</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto">
+        <div class="section-tag reveal">What We Do</div>
+        <h2 class="section-heading reveal reveal-delay-1">
+          Full-Service<br /><em>Catering</em>
+        </h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">💍</div>
+          <h3>Weddings & Receptions</h3>
+          <p>
+            From 50 to 3,000 guests. We handle every course, cocktail hour, and
+            late-night snack station with precision and elegance.
+          </p>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">🏢</div>
+          <h3>Corporate Events</h3>
+          <p>
+            Board luncheons, staff parties, product launches — professional
+            buffets and plated dinners for Victoria Island's biggest firms.
+          </p>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">🎂</div>
+          <h3>Private Celebrations</h3>
+          <p>
+            Birthday parties, naming ceremonies, burial rites — we bring the
+            full CHOP experience to your compound or event hall.
+          </p>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">🍱</div>
+          <h3>Daily Meal Prep</h3>
+          <p>
+            Weekly subscription meal prep for households and offices. Freshly
+            cooked, properly packaged, delivered to your Lagos address.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto">
+        <div class="section-tag reveal">How It Works</div>
+        <h2 class="section-heading reveal reveal-delay-1">
+          Simple as<br /><em>1, 2, 3, 4</em>
+        </h2>
+      </div>
+      <div class="process-steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <h4>Consultation</h4>
+          <p>
+            Tell us your event details, guest count, dietary needs, and budget.
+            We listen first.
+          </p>
+        </div>
+        <div class="step reveal reveal-delay-1">
+          <div class="step-num">02</div>
+          <h4>Menu Curation</h4>
+          <p>
+            Our head chef designs a custom menu tailored to your occasion and
+            cultural context.
+          </p>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-num">03</div>
+          <h4>Tasting Session</h4>
+          <p>
+            Visit our Lekki kitchen for a complimentary tasting. Approve, tweak,
+            perfect.
+          </p>
+        </div>
+        <div class="step reveal reveal-delay-3">
+          <div class="step-num">04</div>
+          <h4>Event Day Magic</h4>
+          <p>
+            Our full team arrives early, sets up beautifully, and handles
+            everything. You enjoy your party.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-end;
+          margin-bottom: 80px;
+        "
+      >
+        <div>
+          <div class="section-tag reveal">Client Love</div>
+          <h2 class="section-heading reveal reveal-delay-1">
+            What Lagos<br /><em>is saying</em>
+          </h2>
+        </div>
+        <div
+          class="reveal reveal-delay-2"
+          style="
+            font-size: 13px;
+            color: rgba(245, 237, 216, 0.4);
+            letter-spacing: 1px;
+          "
+        >
+          4.9 ★ Average Rating
+        </div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            CHOP transformed our daughter's wedding into something straight out
+            of a magazine. The jollof rice alone had guests going back five
+            times.
+          </p>
+          <div class="testi-author">
+            <div class="testi-name">ADAEZE OKONKWO</div>
+            <div class="testi-role">Mother of the Bride · Lekki Phase 1</div>
+          </div>
+        </div>
+
+        <div class="testi-card featured-testi reveal reveal-delay-1">
+          <div class="stars">★★★★★</div>
+          <div class="testi-quote">"</div>
+          <p class="testi-text" style="font-size: 22px">
+            We have used CHOP for every single company event for three years
+            running. They are the gold standard for corporate catering in Lagos.
+            Professional, punctual, and the food is always extraordinary.
+          </p>
+          <div class="testi-author">
+            <div class="testi-name">TUNDE FASHOLA-JAMES</div>
+            <div class="testi-role">
+              Managing Director · FJ Capital, Victoria Island
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal reveal-delay-2">
+          <div class="stars">★★★★★</div>
+          <div class="testi-quote">"</div>
+          <p class="testi-text">
+            The suya station at my 40th was the talk of the whole estate. My
+            guests kept asking for the contact. Quality that speaks for itself.
+          </p>
+          <div class="testi-author">
+            <div class="testi-name">DR. BIMPE ADELEKE</div>
+            <div class="testi-role">Consultant · Ikoyi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-info">
+        <div class="section-tag reveal">Get In Touch</div>
+        <h2 class="section-heading reveal reveal-delay-1">
+          Let's cook<br /><em>your event</em>
+        </h2>
+        <div style="height: 40px"></div>
+        <div class="contact-detail reveal reveal-delay-1">
+          <div class="c-icon">📍</div>
+          <div>
+            <div class="c-label">Our Kitchen</div>
+            <div class="c-value">
+              14 Admiralty Way, Lekki Phase 1<br />Lagos, Nigeria
+            </div>
+          </div>
+        </div>
+        <div class="contact-detail reveal reveal-delay-2">
+          <div class="c-icon">📞</div>
+          <div>
+            <div class="c-label">Phone / WhatsApp</div>
+            <div class="c-value">+234 123 234 5678</div>
+          </div>
+        </div>
+        <div class="contact-detail reveal reveal-delay-3">
+          <div class="c-icon">✉</div>
+          <div>
+            <div class="c-label">Email</div>
+            <div class="c-value">hello@choplagos.ng</div>
+          </div>
+        </div>
+        <div class="contact-detail reveal reveal-delay-4">
+          <div class="c-icon">🕐</div>
+          <div>
+            <div class="c-label">Consultations</div>
+            <div class="c-value">Mon – Sat: 9am – 6pm</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <form
+          class="contact-form reveal reveal-delay-1"
+          onsubmit="handleForm(event)"
+        >
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Amaka Obi" required />
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" placeholder="+234 800 000 0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@email.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Event Type</label>
+              <select required>
+                <option value="" disabled selected>Select event</option>
+                <option>Wedding / Reception</option>
+                <option>Corporate Event</option>
+                <option>Birthday Party</option>
+                <option>Naming Ceremony</option>
+                <option>Burial / Remembrance</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Guest Count</label>
+              <select required>
+                <option value="" disabled selected>Approx. guests</option>
+                <option>Under 50</option>
+                <option>50 – 150</option>
+                <option>150 – 500</option>
+                <option>500 – 1,000</option>
+                <option>1,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Event Date</label>
+            <input type="date" required />
+          </div>
+          <div class="form-group">
+            <label>Tell us more</label>
+            <textarea
+              rows="4"
+              placeholder="Location, special requests, dietary needs, theme..."
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn-primary"
+            style="
+              width: 100%;
+              padding: 18px;
+              font-size: 14px;
+              letter-spacing: 3px;
+            "
+          >
+            SEND ENQUIRY ✦
+          </button>
+        </form>
+        <div
+          id="form-success"
+          style="display: none; text-align: center; padding: 60px 0"
+        >
+          <div
+            style="
+              font-family: &quot;Bebas Neue&quot;, sans-serif;
+              font-size: 48px;
+              color: var(--gold);
+              margin-bottom: 16px;
+            "
+          >
+            E GO BE! NORMAL 🎉
+          </div>
+          <p style="color: rgba(245, 237, 216, 0.6); font-size: 16px">
+            Your enquiry is received. We'll call you within 2 hours.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo"><span>C</span>HOP</div>
+      <div class="footer-copy">
+        © 2026 Chop Catering Lagos. All rights reserved.
+      </div>
+      <div class="footer-socials">
+        <a href="#" title="Instagram">📸</a>
+        <a href="#" title="WhatsApp">💬</a>
+        <a href="#" title="Facebook">📘</a>
+        <a href="#" title="TikTok">🎵</a>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
